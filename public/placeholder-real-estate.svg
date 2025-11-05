@@ -1,0 +1,9 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F3F4F6"/>
+  <path d="M200 100L240 160H160L200 100Z" fill="#9CA3AF"/>
+  <rect x="140" y="160" width="120" height="80" fill="#9CA3AF"/>
+  <rect x="160" y="180" width="20" height="30" fill="#6B7280"/>
+  <rect x="220" y="180" width="20" height="30" fill="#6B7280"/>
+  <rect x="185" y="210" width="30" height="30" fill="#6B7280"/>
+  <text x="200" y="270" text-anchor="middle" fill="#6B7280" font-family="Arial, sans-serif" font-size="12">Inmobiliaria</text>
+</svg>
